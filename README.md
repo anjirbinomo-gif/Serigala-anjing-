@@ -1,1 +1,2 @@
 # Serigala-anjing- buatkan video profesional bergaya seperti pada national geografi.paskan audio narasi dengan frame, terus pakai motion graffic supaya terlihat profesional,efek animasi, efek teks dan semuanya harus sempurna seperti layaknya profesional, jangan terlihat amatir. pakai watermark CINDAY OFFICIAL. 
+untuk frame gambar dan video berantakan,jadi lu cari aja yang cocok.. pokonya video nya Jangan boring di lihat harus nyaman dan enak di lihat, soalnya visual nya banyak yang pakai foto
